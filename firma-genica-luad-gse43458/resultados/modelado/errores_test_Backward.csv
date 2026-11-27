@@ -1,0 +1,10 @@
+Firma,Modelo,Sample_ID,Clase_real,Clase_predicha,Puntaje
+Backward,SVM,GSM1062800,Tumor,Normal,-1.6097
+Backward,SVM,GSM1062810,Normal,Tumor,1.9468
+Backward,XGBoost,GSM1062800,Tumor,Normal,0.0457
+Backward,XGBoost,GSM1062810,Normal,Tumor,0.9835
+Backward,Random Forest,GSM1062800,Tumor,Normal,0.0102
+Backward,Random Forest,GSM1062806,Normal,Tumor,0.64
+Backward,Random Forest,GSM1062810,Normal,Tumor,1.0
+Backward,Red Neuronal,GSM1062800,Tumor,Normal,0.016
+Backward,Red Neuronal,GSM1062810,Normal,Tumor,0.9923

@@ -1,0 +1,8 @@
+"Criterio","N"
+"Genes evaluados",18865
+"FDR < 0,05",11346
+"FDR < 0,01",8999
+"DEGs (|log2FC| >= 1 y FDR < 0,05)",907
+"  Sobreexpresados",235
+"  Subexpresados",672
+"Criterio estricto (|log2FC| >= 1,5 y FDR < 0,01)",315

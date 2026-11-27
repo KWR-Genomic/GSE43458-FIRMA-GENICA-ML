@@ -1,0 +1,5 @@
+Firma,Modelo,AUC_no_fumadores,Sens_tumores_no_fumadores,Sens_nf_IC,Sens_tumores_fumadores,Sens_f_IC,Errores_no_fumadores
+RFE,SVM,0.9666666666666668,0.9,[0.555–0.997],1.0,[0.541–1.000],3
+RFE,XGBoost,0.9666666666666667,0.9,[0.555–0.997],1.0,[0.541–1.000],2
+RFE,Random Forest,0.9666666666666668,0.9,[0.555–0.997],1.0,[0.541–1.000],3
+RFE,Red Neuronal,0.9666666666666668,0.9,[0.555–0.997],1.0,[0.541–1.000],3

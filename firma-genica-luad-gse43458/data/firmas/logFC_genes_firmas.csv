@@ -1,0 +1,20 @@
+"Gen","Firma","Probe_ID","GENENAME","Media_Tumor_train","Media_Normal_train","logFC","Veces","t","adj.P.Val"
+"SERTM1","RFE + Backward","7968650","serine rich and transmembrane domain containing 1",6.971,8.859,-1.888,3.7,-20.66,1.69e-31
+"STX11","RFE","8122457","syntaxin 11",8.631,10.602,-1.971,3.92,-10.97,3.15e-16
+"AHNAK","RFE","7948667","AHNAK nucleoprotein",10.598,11.646,-1.048,2.07,-10.71,9.38e-16
+"CNTN6","RFE","8077299","contactin 6",6.066,8.501,-2.435,5.41,-15.81,2.43e-24
+"SPP1","RFE + Forward","8096301","secreted phosphoprotein 1",11.578,7.108,4.47,22.17,14.45,2.99e-22
+"AGER","RFE","8125341","advanced glycosylation end-product specific receptor",8.51,12.235,-3.724,13.22,-13.74,4.49e-21
+"C10orf67","RFE","7932542","chromosome 10 open reading frame 67",4.987,6.75,-1.762,3.39,-19.79,1.96e-30
+"FHL5","RFE","8121181","four and a half LIM domains 5",6.405,8.867,-2.462,5.51,-13.47,1.27e-20
+"CLIC5","RFE","8126729","chloride intracellular channel 5",7.153,9.884,-2.73,6.64,-12.13,2.49e-18
+"TNNC1","RFE","8087925","troponin C1, slow skeletal and cardiac type",7.37,9.235,-1.866,3.64,-14.99,3.89e-23
+"DENND3","RFE","8148476","DENN domain containing 3",8.611,9.962,-1.352,2.55,-12.43,6.89e-19
+"CAV2","RFE + Backward","8135587","caveolin 2",9.634,11.584,-1.95,3.86,-11.3,7.55e-17
+"TRHDE","RFE + Backward","7957221","thyrotropin releasing hormone degrading enzyme",5.383,7.406,-2.023,4.06,-14.81,6.9e-23
+"INPP5A","RFE","7931479","inositol polyphosphate-5-phosphatase A",8.122,9.212,-1.09,2.13,-13.27,2.79e-20
+"PALMD","RFE","7903227","palmdelphin",7.815,9.688,-1.873,3.66,-11.15,1.44e-16
+"SOSTDC1","Forward","8138363","sclerostin domain containing 1",5.891,9.196,-3.305,9.88,-17.52,5.75e-27
+"WIF1","Forward","7964722","Wnt inhibitory factor 1",7.567,11.581,-4.013,16.15,-9.88,3.37e-14
+"SCGB1A1","Forward","7940654","secretoglobin family 1A member 1",9.792,12.53,-2.738,6.67,-5.43,3.94e-06
+"FABP4","Forward","8151532","fatty acid binding protein 4",6.328,10.676,-4.347,20.36,-12.68,2.7e-19

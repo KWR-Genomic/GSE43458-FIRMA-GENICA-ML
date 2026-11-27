@@ -1,0 +1,5 @@
+"Sample_ID","Tejido","Tabaquismo","Distancia_media","Particion"
+"GSM1062769","Tumor","Never-smoker",172.73,"Entrenamiento"
+"GSM1062783","Tumor","Never-smoker",165.3,"Prueba"
+"GSM1062810","Normal","Never-smoker",153.33,"Prueba"
+"GSM1062837","Tumor","Smoker",170.17,"Entrenamiento"

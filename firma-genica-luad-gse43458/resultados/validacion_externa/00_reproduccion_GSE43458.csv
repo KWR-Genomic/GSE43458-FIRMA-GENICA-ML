@@ -1,0 +1,4 @@
+Versión,AUC,TN,FP,FN,TP
+Tesis (MinMax),0.9895833333333334,4,2,0,16
+z con parámetros de entrenamiento,0.9895833333333334,4,2,0,16
+z dentro de la cohorte de prueba,0.9895833333333334,4,2,0,16

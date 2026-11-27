@@ -1,0 +1,13 @@
+# Python 3.10 o superior
+numpy>=1.26
+pandas>=2.1
+scipy>=1.11
+scikit-learn==1.6.1   # versión de la ejecución original; otras versiones cambian el Random Forest (ver README)
+xgboost>=2.0
+matplotlib>=3.8
+openpyxl>=3.1
+joblib>=1.3
+umap-learn>=0.5     # solo para src/figuras.py (proyección UMAP)
+nbformat>=5.9
+# Solo para el cuaderno 01 (R desde Python, en Google Colab):
+# rpy2>=3.5
